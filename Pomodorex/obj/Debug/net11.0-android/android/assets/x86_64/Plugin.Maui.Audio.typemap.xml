@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="Plugin.Maui.Audio" assembly-full-name="Plugin.Maui.Audio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" mvid="34229716d11649359afb9e46b4c88f72">
+  <java-to-managed>
+    <entry java-name="crc64467b05f37239e7a6/AudioPlayer_AudioFocusChangeListener" managed-name="Plugin.Maui.Audio.AudioPlayer+AudioFocusChangeListener, Plugin.Maui.Audio" managed-type-token-id="33554485" />
+    <entry java-name="crc64467b05f37239e7a6/StreamMediaDataSource" managed-name="Plugin.Maui.Audio.StreamMediaDataSource, Plugin.Maui.Audio" managed-type-token-id="33554467" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64467b05f37239e7a6/AudioPlayer_AudioFocusChangeListener" managed-name="Plugin.Maui.Audio.AudioPlayer+AudioFocusChangeListener, Plugin.Maui.Audio" managed-type-token-id="33554485" />
+    <entry java-name="crc64467b05f37239e7a6/StreamMediaDataSource" managed-name="Plugin.Maui.Audio.StreamMediaDataSource, Plugin.Maui.Audio" managed-type-token-id="33554467" />
+  </managed-to-java>
+</api>
